@@ -1,7 +1,7 @@
 
 {
-  "version": "5.0.0",
-  "downloadUrl": "https://github.com/Ramy-Adnan/ALIBA_COMPANY/releases/download/accountsv5/RAMYAPP.exe",
+  "version": "6.0.0",
+  "downloadUrl": "https://github.com/Ramy-Adnan/ALIBA_COMPANY/releases/download/accountsv6/RAMYAPP.exe",
   "releaseNotes": "- إصلاح مشكلة الطباعة\n- تحسين الأداء",
   "mandatory": false
 }
