@@ -2,6 +2,8 @@
 {
   "version": "6.0.0",
   "downloadUrl": "https://github.com/Ramy-Adnan/ALIBA_COMPANY/releases/download/accountsv6/RAMYAPP.exe",
-  "releaseNotes": "- إصلاح مشكلة الطباعة\n- تحسين الأداء",
-  "mandatory": false
+  "mandatory": false,
+  "Reason": "تحسين تجربة المستخدم",
+  "Features": "إضافة الحاسبة للجرد",
+  "Fixes": "معالجة مشكلة تعديل الحركات"
 }
